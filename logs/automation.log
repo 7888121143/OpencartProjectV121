@@ -1,0 +1,39 @@
+14:43:41.242 [main] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Finished TC001_AccountRegistraionTestV121 *****
+14:45:24.131 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\user\eclipse-workspace\OpencartProjectV121\crossbrowserTetsing.xml"
+14:45:24.821 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\user\eclipse-workspace\OpencartProjectV121\crossbrowserTetsing.xml
+
+14:45:34.544 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Starting TC001_AccountRegistraionTestV121 *****
+14:45:35.216 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Clicked on MyAccount *****
+14:45:36.927 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Clicked on Register *****
+14:45:36.932 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Providing Customer details *****
+14:45:46.037 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Validating expected message *****
+14:45:46.237 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Finished TC001_AccountRegistraionTestV121 *****
+14:45:52.029 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Starting TC001_AccountRegistraionTestV121 *****
+14:45:52.358 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Clicked on MyAccount *****
+14:45:53.882 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Clicked on Register *****
+14:45:53.884 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Providing Customer details *****
+14:45:56.085 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Validating expected message *****
+14:45:56.158 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Finished TC001_AccountRegistraionTestV121 *****
+14:57:05.317 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\user\eclipse-workspace\OpencartProjectV121\crossbrowserTetsing.xml"
+14:57:06.063 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\user\eclipse-workspace\OpencartProjectV121\crossbrowserTetsing.xml
+
+14:57:19.892 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Starting TC001_AccountRegistraionTestV121 *****
+14:57:20.563 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Clicked on MyAccount *****
+14:57:23.339 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Clicked on Register *****
+14:57:23.343 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Providing Customer details *****
+14:57:28.652 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Validating expected message *****
+14:57:28.773 [TestNG-tests-1] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Finished TC001_AccountRegistraionTestV121 *****
+14:57:31.293 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Starting TC001_AccountRegistraionTestV121 *****
+14:57:31.522 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Clicked on MyAccount *****
+14:57:33.280 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Clicked on Register *****
+14:57:33.283 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Providing Customer details *****
+14:57:35.143 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Validating expected message *****
+14:57:35.200 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistraionTestV121 - ***** Finished TC001_AccountRegistraionTestV121 *****
+13:31:05.643 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\user\eclipse-workspace\OpencartProjectV121\master.xml"
+13:31:06.572 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\user\eclipse-workspace\OpencartProjectV121\master.xml
+
+13:31:14.972 [main] INFO  TestCases.TC001_LoginPageTestV121 - ***** Starting TC001_LoginPageTestV121 *****
+13:31:18.705 [main] INFO  TestCases.TC001_LoginPageTestV121 - ***** Finished TC001_LoginPageTestV121 *****
